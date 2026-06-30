@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Infinityers Show Voting</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<img id="background" src="backgrouh.png">
+
+<div id="page">
+
+<img id="title" src="llamativetitle.png">
+
+<div id="voteCounter">
+
+<img id="votedText" src="voted.png">
+
+<img id="voteNumber" src="num0.png">
+
+</div>
+
+<div id="contestants">
+
+<div class="contestant">
+
+<img class="character" src="glassJuice.png">
+
+<img class="voteButton"
+src="voteButton.png"
+onclick="chooseContestant('glassJuice')">
+
+</div>
+
+<div class="contestant">
+
+<img class="character" src="IMON.png">
+
+<img class="voteButton"
+src="voteButton.png"
+onclick="chooseContestant('IMON')">
+
+</div>
+
+<div class="contestant">
+
+<img class="character" src="chocoLateCake.png">
+
+<img class="voteButton"
+src="voteButton.png"
+onclick="chooseContestant('chocoLateCake')">
+
+</div>
+
+<div class="contestant">
+
+<img class="character" src="aPPle.png">
+
+<img class="voteButton"
+src="voteButton.png"
+onclick="chooseContestant('aPPle')">
+
+</div>
+
+</div>
+
+<div id="confirmWindow">
+
+<img id="confirmBackground"
+src="messagecomfirm.png">
+
+<div id="confirmButtons">
+
+<img
+id="confirmVote"
+src="votecomfim.png"
+onclick="confirmVote()">
+
+<img
+id="denyVote"
+src="votedeny.png"
+onclick="denyVote()">
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
